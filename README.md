@@ -27,13 +27,6 @@ UndergroundApp-VisDetect/
 │   │   ├── _utils/
 │   │   ├── config/
 │   │   ├── core/
-│   │   │   ├── auto_tester.py
-│   │   │   ├── browser_manager.py
-│   │   │   ├── event_handlers.py
-│   │   │   ├── info_extract.py
-│   │   │   ├── ocr.py
-│   │   │   ├── page_manager.py
-│   │   │   └── qrcode.py
 │   │   ├── js/
 │   │   └── main.py
 │   └── batch_nslookup.py
@@ -43,6 +36,9 @@ UndergroundApp-VisDetect/
 │   ├── apk_detector_text_only.py
 │   ├── config.py
 │   └── llm_analyzer.py
+├── samples/
+│   ├── apks/
+│   └── icons/
 ├── requirements.txt
 └── LICENSE
 ```
@@ -193,6 +189,13 @@ go build -o ksubdomain
 
 Requires `libpcap-dev` on Linux or `WinPcap` on Windows.
 
+## Samples
+
+The `samples/` directory contains example data for testing:
+
+- `samples/apks/`: Sample underground APK files for detection testing
+- `samples/icons/`: Extracted app icons showing typical underground app visual patterns
+
 ## Output Example
 
 ```json
@@ -221,3 +224,5 @@ MIT License
 ## Disclaimer
 
 - This tool is intended for security research and academic purposes only
+- Do not use for illegal purposes
+- Detection results are for reference only; manual review is recommended
