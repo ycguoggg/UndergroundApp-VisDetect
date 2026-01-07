@@ -22,7 +22,6 @@ env/
 .DS_Store
 
 # Project specific
-*.apk
 detection_results.json
 temp_*/
 *.log
